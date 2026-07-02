@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cast Your Vote</title>
+
+  <style>
+    :root {
+      --red-main: #b91c1c;
+      --red-dark: #7f1d1d;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      --page-bg: #ffffff;
+      --soft-bg: #fff5f5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--page-bg);
+      color: var(--text-dark);
+    }
+
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      padding: 28px 18px 40px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 760px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--red-main);
+      font-size: clamp(2.2rem, 8vw, 4.4rem);
+      line-height: 1.05;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .subtitle {
+      margin: 14px auto 22px;
+      max-width: 620px;
+      color: var(--text-muted);
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      line-height: 1.5;
+    }
+
+    .button-row {
+      display: flex;
+      justify-content: center;
+      margin: 18px 0 26px;
+    }
+
+    .results-button {
+      display: inline-block;
+      padding: 13px 26px;
+      background: var(--red-main);
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .results-button:hover {
+      background: var(--red-dark);
+      transform: translateY(-1px);
+    }
+
+    .form-wrapper {
+      width: 100%;
+      background: var(--soft-bg);
+      border-radius: 18px;
+      padding: 14px;
+    }
+
+    .form-wrapper iframe {
+      width: 100%;
+      height: 650px;
+      border: 0;
+      display: block;
+      background: white;
+      border-radius: 12px;
+    }
+
+    .small-note {
+      margin-top: 22px;
+      text-align: center;
+      color: #777777;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 24px 12px 34px;
+      }
+
+      .form-wrapper {
+        padding: 8px;
+        border-radius: 14px;
+      }
+
+      .form-wrapper iframe {
+        height: 720px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <div class="container">
+      <header>
+        <h1>Cast Your Vote</h1>
+
+        <p class="subtitle">
+          Choose the haircut option you want to vote for. Please only vote once.
+        </p>
+
+        <div class="button-row">
+          <a class="results-button" href="index.html">
+            Return to Results
+          </a>
+        </div>
+      </header>
+
+      <section class="form-wrapper">
+        <iframe 
+          src="https://docs.google.com/forms/d/e/1FAIpQLScXAci1PxXzWQCbyFonvX23aAta0woo8xJECMQ0-r0rLJEd_A/viewform?embedded=true"
+          width="640"
+          height="578"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0">
+          Loading…
+        </iframe>
+      </section>
+
+      <p class="small-note">
+        After voting, return to the results page to see the live count.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
